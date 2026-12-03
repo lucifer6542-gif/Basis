@@ -4,7 +4,7 @@
   "num_threads": 2,
   "stack_size_bytes": 1073741824,
   "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
-  "unpermitted_axiom_hard_error": false,
+  "unpermitted_axiom_hard_error": true,
   "nat_extension": true,
   "string_extension": true,
   "print_axioms": false,
