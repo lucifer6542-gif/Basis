@@ -110,7 +110,8 @@ noncomputable def chi (L : Submodule ℤ (Bases M →₀ ℤ)) :
 noncomputable def latKer (L : Submodule ℤ (Bases M →₀ ℤ)) : Ideal (Laurent M K) :=
   RingHom.ker (chi M K L)
 
-/-- `c = rank ker_ℤ A_M` (`= N - rank A_M` by `rank_nullity`). -/
+/-- `c = rank ker_ℤ A_M` (`= N - rank A_M` by `rank_nullity`, with `rank A_M` the rank of the
+image over `ℤ`; `codim_eq_Q` for the rank over `ℚ`). -/
 noncomputable def codim : ℕ := finrank ℤ (LinearMap.ker (incidence M))
 
 end Defs
@@ -635,7 +636,8 @@ theorem exists_square_finset [M.RankPos] :
       (fun a b h => Subtype.ext (Subtype.mk.inj h))
     exact this
 
-/-- `c = N - rank A_M`. -/
+/-- `c = N - rank A_M`, with `rank A_M` the rank of the image over `ℤ` (`codim_eq_Q` for the rank
+over `ℚ`). -/
 theorem codim_eq : codim M = Nat.card (Bases M) - finrank ℤ (LinearMap.range (incidence M)) := by
   have := rank_nullity M
   rw [codim]; omega

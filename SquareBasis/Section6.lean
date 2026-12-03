@@ -7,9 +7,12 @@ public import Mathlib.LinearAlgebra.FreeModule.PID
 /-!
 # Section 6 of the paper: uniform matroids
 
+Numbering of the first version (Section 7 of the revised version); `rank A_M` denotes the rank of
+the image of `A_M` over `ℤ` (equal to the rank over `ℚ`, see `RankQ.lean`).
+
 * `rank_nullity` — `rank A_M + rank ker_ℤ A_M = N`.
-* `lemma61` — **Lemma 6.1** (unitriangularity).
-* `prop62` — **Proposition 6.2**: `rank A_{U_{k,n}} = n`, and the squares `r_s` (`s ∈ S`)
+* `lemma61` — **Lemma 6.1** (Lemma 7.1 of the revised version; unitriangularity).
+* `prop62` — **Proposition 6.2** (7.2 of the revised version): `rank A_{U_{k,n}} = n`, and the squares `r_s` (`s ∈ S`)
   form a `ℤ`-basis of `ker_ℤ A_{U_{k,n}}`.
 * `example63` — **Example 6.3** (`U_{2,4}`).
 -/
@@ -116,7 +119,8 @@ noncomputable instance {n : ℕ} {M : Matroid (Fin n)} (S : Finset (Bases M)) :
 instance {n : ℕ} {M : Matroid (Fin n)} (S : Finset (Bases M)) : Fintype (SubColex S) :=
   inferInstanceAs (Fintype {s // s ∈ S})
 
-/-- **Lemma 6.1.** Let `S` be a set of `N - rank A_M` bases, and suppose that for each `s ∈ S`
+/-- **Lemma 6.1** (Lemma 7.1 of the revised version; `rank A_M` is the rank of the image over
+`ℤ`, see `lemma61_Q` for the rank over `ℚ`). Let `S` be a set of `N - rank A_M` bases, and suppose that for each `s ∈ S`
 there is a square `r_s` whose `s`-coordinate is `±1` and whose support contains no element of
 `S` that is colex-larger than `s`. Then `{r_s : s ∈ S}` is a `ℤ`-basis of `ker_ℤ A_M`. -/
 theorem lemma61 {n : ℕ} (M : Matroid (Fin n)) (S : Finset (Bases M))
@@ -227,7 +231,8 @@ theorem incidence_single_coe {M : Matroid (Fin n)} (X : Finset (Fin n)) (h : M.I
   simp only [Set.indicator_apply, Finset.mem_coe, Finset.sum_apply, Pi.single_apply,
     Finset.sum_ite_eq]
 
-/-- For `1 ≤ k ≤ n - 1`, `rank A_{U_{k,n}} = n`. -/
+/-- For `1 ≤ k ≤ n - 1`, `rank A_{U_{k,n}} = n` (rank of the image over `ℤ`; `rank_unif_Q` for
+the rank over `ℚ`). -/
 theorem rank_unif (hk1 : 1 ≤ k) (hk : k < n) :
     finrank ℤ (LinearMap.range (incidence (unif k n))) = n := by
   apply le_antisymm
@@ -372,7 +377,7 @@ theorem rS_data (hk1 : 1 ≤ k) (hk : k < n) {s : Finset (Fin n)} (hs : s ∈ Ss
     rw [single_congr _ b1 (Finset.coe_insert i B), single_congr _ b2 (Finset.coe_insert j B),
       single_congr _ b3 (Finset.coe_insert i B'), single_congr _ b4 (Finset.coe_insert j B')]
 
-/-- **Proposition 6.2.** For `1 ≤ k ≤ n - 1`: `rank A_{U_{k,n}} = n`; `T` consists of `n`
+/-- **Proposition 6.2** (7.2 of the revised version). For `1 ≤ k ≤ n - 1`: `rank A_{U_{k,n}} = n`; `T` consists of `n`
 subsets of size `k`; each `r_s` (`s ∈ S`) is a square; and the squares `r_s` form a `ℤ`-basis
 of `ker_ℤ A_{U_{k,n}}`. -/
 theorem prop62 (hk1 : 1 ≤ k) (hk : k < n) :
