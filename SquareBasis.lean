@@ -24,3 +24,11 @@ public import SquareBasis.Theorem74
 public import SquareBasis.Remark75
 public import SquareBasis.Toric
 public import SquareBasis.Section8
+public import SquareBasis.Adjacent
+public import SquareBasis.AdjDirectSum
+public import SquareBasis.AdjConnected
+public import SquareBasis.AdjTheorem
+public import SquareBasis.AdjCriterion
+public import SquareBasis.Remark87
+public import SquareBasis.Cycles
+public import SquareBasis.RankQ

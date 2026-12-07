@@ -68,3 +68,66 @@ Expected for every line: `[propext, Classical.choice, Quot.sound]` (no `sorryAx`
 
 -- Tutte's theorem
 #print axioms SquareBasis.tutte_minor
+
+-- Revised paper (v2): Theorem 1.2 and Section 6
+#check @SquareBasis.adjacent_square_basis_theorem_paper
+#print axioms SquareBasis.adjacent_square_basis_theorem_paper
+#print axioms SquareBasis.thm12
+#print axioms SquareBasis.span_adjSquares
+#print axioms SquareBasis.lemma61a
+#print axioms SquareBasis.hasAdjSquareBasis_dual_iff
+#print axioms SquareBasis.adj_dsum
+#print axioms SquareBasis.basisGraph_conn
+#print axioms SquareBasis.lemma63
+#print axioms SquareBasis.lemma64_edge
+#print axioms SquareBasis.lemma64
+#print axioms SquareBasis.lemma65
+#print axioms SquareBasis.extCut_modularCut
+#print axioms SquareBasis.vertex_iff
+#print axioms SquareBasis.edge_of_tutteAdjacent
+#print axioms TutteFormalization.path_theorem
+#print axioms SquareBasis.prop67
+#print axioms SquareBasis.thm12_conn
+#print axioms SquareBasis.thm45_of_tutte
+
+-- Revised paper (v2): Section 8
+#print axioms SquareBasis.cor81_adj
+#print axioms SquareBasis.three_term
+#print axioms SquareBasis.gp3
+#print axioms SquareBasis.lemma84
+#print axioms SquareBasis.thm85a
+#print axioms SquareBasis.thm85b
+#print axioms SquareBasis.absCr_square
+#print axioms SquareBasis.cor86a
+#print axioms SquareBasis.cor86b
+#print axioms SquareBasis.absCr_degenerate
+#print axioms SquareBasis.remark87
+#print axioms SquareBasis.adjSquare_cycle
+#print axioms SquareBasis.isAdjSquare_of_cycle
+#print axioms SquareBasis.tutteAdjacent_of_not_subset_union
+#print axioms SquareBasis.edge_iff
+#print axioms SquareBasis.eps_of_isBase_empty
+#print axioms SquareBasis.not_span_of_isBase_empty
+
+-- further results named in the README table
+#print axioms SquareBasis.hasAdjSquareBasis_paper
+#print axioms SquareBasis.IsAdjSquare.dualMap
+#print axioms SquareBasis.tensor_family_li
+#print axioms SquareBasis.sq1_adj
+#print axioms SquareBasis.sq2_adj
+#print axioms SquareBasis.sq3_adj
+#print axioms SquareBasis.adjSqAdj_of_h1Adj
+#print axioms SquareBasis.lift_of_adjSqAdj
+#print axioms SquareBasis.sign_core
+#print axioms SquareBasis.ratio_adj
+
+-- rank A_M over ℚ (the rank used in the paper) and the counts N - rank A_M
+#check @SquareBasis.finrank_range_incidence_eq_rankQ
+#print axioms SquareBasis.finrank_int_span_eq_finrank_rat_span
+#print axioms SquareBasis.finrank_range_incidence_eq_rankQ
+#print axioms SquareBasis.codim_eq_Q
+#print axioms SquareBasis.thm11_Q
+#print axioms SquareBasis.thm12_Q
+#print axioms SquareBasis.cor71_height_Q
+#print axioms SquareBasis.lemma61_Q
+#print axioms SquareBasis.rank_unif_Q

@@ -8,3 +8,7 @@ rev = "e62b985f6c61653ebb17cb81d85565022fb1103d"
 
 [[lean_lib]]
 name = "SquareBasis"
+
+[[lean_lib]]
+name = "TutteFormalization"
+leanOptions = { maxSynthPendingDepth = 3, relaxedAutoImplicit = false }

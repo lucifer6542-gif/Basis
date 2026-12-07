@@ -348,7 +348,7 @@ theorem thm74b_of_span [M.RankPos] (hS : Setup Q Q' M) {R : Set (Bases M →₀ 
         ring)
     exact ⟨G, _, hG, fun i => Real.exp_pos _, hQ⟩
 
-/-- **Theorem 7.4(b)**, as stated in the paper (`R` a square basis). -/
+/-- **Theorem 7.4(b)**, as stated in the first version of the paper (`R` a square basis). -/
 theorem thm74b (hS : Setup Q Q' M) {R : Set (Bases M →₀ ℤ)} (hRsq : ∀ z ∈ R, IsSquare M z)
     (hRli : LinearIndependent ℤ (fun z : R => (z : Bases M →₀ ℤ)))
     (hR : Submodule.span ℤ R = LinearMap.ker (incidence M)) :
