@@ -9,7 +9,8 @@ formalized is below. Theorem and section numbers refer to the revised version; t
 numbering is mapped at the end of this file.
 
 Paper: [A Square Basis Theorem for Matroids](https://lucifer6542-gif.github.io/Matroid/square-basis.html)
-(DOI [10.5281/zenodo.24135970](https://doi.org/10.5281/zenodo.24135970)).
+(DOI [10.5281/zenodo.24135969](https://doi.org/10.5281/zenodo.24135969), all versions; the revised version is
+version 2, DOI [10.5281/zenodo.24943441](https://doi.org/10.5281/zenodo.24943441)).
 
 > For every finite matroid `M` of rank at least one, the integer kernel `ker_ℤ A_M` of the
 > basis incidence matrix has a `ℤ`-basis consisting of square relations
